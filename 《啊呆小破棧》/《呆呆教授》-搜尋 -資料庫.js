@@ -23,6 +23,7 @@ const allCategories = [
 //不屬於上述內容，則為「呆呆叫」。
 //可以複選。
 const workData = [
+    { date: '2026-11-24', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E6%98%93%E5%AE%B9%E8%A1%93', area: ' 《永夜暗夜》', category: ' 《修道院》修體', title: ' 易容術', rarity: ' 傳奇', prefix: ' 清潔篇', suffix: ' 身體健康' },
     { date: '2026-11-19', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E8%90%AC%E6%95%99%E6%AD%B8%E4%B8%80', area: ' 《永夜暗夜》', category: ' 《社會學院》', title: ' 萬教歸一', rarity: ' 傳奇', prefix: ' 問題導向<br>', suffix: ' 教育<br>心靈<br>投資成本<br>認知誤導' },
     { date: '2026-11-19', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E9%8D%9B%E9%8D%8A%E7%AF%87', area: ' 《永夜暗夜》', category: ' 《修道院》修體', title: ' 鍛鍊篇', rarity: ' 稀有', prefix: ' 健身篇', suffix: ' 身體健康<br>投資成本<br>運動健身' },
     { date: '2026-11-11', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/ai%E9%81%8B%E7%94%A8%E7%AF%87', area: ' 《永夜暗夜》', category: ' 《科博館》', title: ' AI運用篇', rarity: ' 稀有', prefix: ' 標籤式|AI式資料整理', suffix: ' 環境<br>投資成本<br>規劃佈局' },

@@ -26,6 +26,9 @@ const sidebarContent = `
         <li><a href="#"></a></li>
         </details>
 
+<h3 style="text-align: center;">《POE3.30》</h3><hr class="a001">
+        <p>ID：祖傳伶珠<BR>
+        技能：天雷之珠&圖騰/聖宗</p>
 <h3 style="text-align: center;">《POE3.29》</h3><hr class="a001">
         <p>ID：呆呆咆哮<BR>
         技能：靈體撕裂/秘術家</p>
