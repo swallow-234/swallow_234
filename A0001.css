@@ -808,7 +808,7 @@
   text-decoration-line: underline;
   text-decoration-color: var(--A002);  
   text-decoration-style: solid;  
-  text-underline-offset: 2.5px;
+  text-underline-offset: 0.1px;
 }
 .ddd {
     color: var(--A004);
@@ -1016,3 +1016,16 @@
 
   /* 控制隱藏與顯示的 Class */
   .hidden { display: none !important; }
+
+  /* embed-badge　搜尋表格的渲染內容標籤 */
+        .embed-badge {
+            display: inline-block;
+            background-color: rgba(240, 136, 62, 0.15);
+            color: #f0883e;
+            border: 1px solid rgba(240, 136, 62, 0.4);
+            padding: 1px 8px;
+            border-radius: 9999px;
+            font-size: 0.85em;
+            margin-left: 4px;
+            font-weight: 500;
+        }

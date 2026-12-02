@@ -16,12 +16,17 @@ function renderTable(data, tbodyId) {
             <td>${item.area}</td>
             <td>${item.category}</td>
             <td>${item.title}</td>
-            <td class="rare-${item.rarity}">${item.rarity}</td>
+            <td class="rare-${item.rarity.trim()}">${item.rarity}</td>
             <td>${item.prefix}</td>
             <td>${item.suffix}</td>
         `;
         tbody.appendChild(tr);
     });
+
+    // 【附加區塊】表格內容放好後，交由外部渲染腳本接力處理
+    if (typeof window.runSearchEmbedRender === 'function') {
+        window.runSearchEmbedRender(tbody);
+    }
 }
 
 // 3. 核心搜查篩選與表格切換功能

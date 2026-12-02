@@ -140,7 +140,8 @@ const sidebarContent = `
           <li><a href="https://www.tncc.gov.tw/mtrecordlist.asp?orcaid=DCF819D7-D2F8-449B-AD87-59005E51F6A6">會議紀錄</a></li>
           <li><a href="https://www.tncc.gov.tw/councilmovielist.asp?orcaid=EF1DC98A-A077-4EEA-9687-DE0113752A11">議事影音</a></li>
           <li><a href="https://www.tncc.gov.tw/motion1.asp">議案檢索</a></li>
-          <li><a href="https://www.tncc.gov.tw/2019/pur.asp?nsub=T00000">預決算查詢</a></li>
+          <li><a href="https://www.tncc.gov.tw/2019/pur.asp?nsub=T00000">預決算查詢</a>2020/08/28截止</li>
+          <li><a href="https://www.tainan.gov.tw/cl.aspx?n=2279">預決算查詢</a></li>
           <li><a href="https://law01.tainan.gov.tw/glrsnewsout/">主管法規</a></li>
       <h5 style="text-align: center;">高雄市</h5><hr class="a001">
           <li><a href="https://www.kcg.gov.tw/Default.aspx">高雄市</a></li>
@@ -164,14 +165,15 @@ const sidebarContent = `
           <li><a href="https://exlaw.klcg.gov.tw/">主管法規</a></li>
       <h5 style="text-align: center;">新竹市</h5><hr class="a001">
           <li><a href="https://www.hccg.gov.tw/hccg/index">新竹市</a></li>
-          <li><a href="https://dep-administration.hccg.gov.tw/ch/home.jsp?id=31&parentpath=0,3,29">市長施政報告</a></li>
-          <li><a href="https://dep-administration.hccg.gov.tw/ch/home.jsp?id=10081&parentpath=0,3,29">年度施政計畫</a></li>
-          <li><a href="https://dep-administration.hccg.gov.tw/ch/home.jsp?id=30&parentpath=0,3,29">年度施政報告</a></li>
-          <li><a href="https://dep-administration.hccg.gov.tw/ch/home.jsp?id=32&parentpath=0,3,29">機關工作報告</a></li>
+          <li><a href="https://www.hccg.gov.tw/hccg/index">新竹市</a></li>
+          <li><a href="https://www.hccg.gov.tw/hccg/app/fileDownload/list?id=30522">市長施政報告</a></li>
+          <li><a href="https://www.hccg.gov.tw/hccg/app/fileDownload/list?id=30520">年度施政計畫</a></li>
+          <li><a href="https://www.hccg.gov.tw/hccg/app/folder/215">年度施政報告</a></li>
+          <li><a href="https://www.hccg.gov.tw/hccg/app/folder/215">機關工作報告</a></li>
           <li><a href="https://www.hsinchu-cc.gov.tw/TC/index.aspx">市議會</a></li>
           <li><a href="https://www.hsinchu-cc.gov.tw/tc/information.aspx?mid=46#">會議紀錄</a></li>
           <li><a href="https://www.hsinchu-cc.gov.tw/tc/meetingVideo.aspx?mid=85">議事影音</a></li>
-          <li><a href="https://www.hsinchu-cc.gov.tw/tc/report.aspx?mid=44">預決算查詢</a></li>
+          <li><a href="https://www.hsinchu-cc.gov.tw/tc/file.aspx?mid=117&id=118">預決算查詢</a></li>
           <li><a href="https://law.hccg.gov.tw/">主管法規</a></li>
       <h5 style="text-align: center;">嘉義市</h5><hr class="a001">
           <li><a href="https://www.chiayi.gov.tw/">嘉義市</a></li>
@@ -182,7 +184,7 @@ const sidebarContent = `
           <li><a href="https://www.cycc.gov.tw/Default.aspx">市議會</a></li>
           <li><a href="https://www.cycc.gov.tw/web/AnnF/listAnnounce.aspx?c0=4769">會議紀錄</a></li>
           <li><a href="https://www.cycc.gov.tw/web/Media/listMedia.aspx?c0=3715">議事影音</a></li>
-          <li><a href="https://www.cycc.gov.tw/web/Expect_Search/listExpect_Search.aspx?c0=3672">預決算查詢</a></li>
+          <li><a href="https://account.chiayi.gov.tw/cl.aspx?n=79">預決算查詢</a></li>
           <li><a href="https://law.chiayi.gov.tw/">主管法規</a></li>
       <h5 style="text-align: center;">新竹縣</h5><hr class="a001">
           <li><a href="https://www.hsinchu.gov.tw/">新竹縣</a></li>
@@ -209,7 +211,7 @@ const sidebarContent = `
           <li><a href="https://www.miaoli.gov.tw/News.aspx?n=322&sms=9480&_CSN=2">主管法規</a></li>
       <h5 style="text-align: center;">彰化縣</h5><hr class="a001">
           <li><a href="https://www.chcg.gov.tw/ch2/index.aspx">彰化縣</a></li>
-          <li><a href="https://planning.chcg.gov.tw/07other/other01_list.aspx?topsn=303">縣長施政報告</a></li>
+          <li><a href="https://www.chcg.gov.tw/DTO/planning/07other/other01_list.aspx?topsn=303">縣長施政報告</a></li>
           <li><a href="https://planning.chcg.gov.tw/07other/other01_list.aspx?topsn=328">年度施政計畫</a></li>
           <li><a href="https://general.chcg.gov.tw/07other/other01_list.aspx?topsn=6081">機關工作報告</a></li>
           <li><a href="https://www.chcc.gov.tw/">縣議會</a></li>
@@ -228,7 +230,7 @@ const sidebarContent = `
           <li><a href="https://www.ntcc.gov.tw/index.aspx">縣議會</a></li>
           <li><a href="https://www.ntcc.gov.tw/tw/meeting/index.aspx">會議紀錄</a></li>
           <li><a href="https://www.youtube.com/channel/UCSylXMliCfhIWaO-zgCCaWA/videos">議事影音</a></li>
-          <li><a href="https://www.ntcc.gov.tw/tw/news/p03.aspx?kind=22">預決算查詢</a></li>
+          <li><a href="https://www.nantou.gov.tw/big5/bureau/download.php?dptid=376480000AU230000&catetype=01&cid=110">預決算查詢</a></li>
           <li><a href="https://glrs.nantou.gov.tw/glrsout/">主管法規</a></li>
       <h5 style="text-align: center;">雲林縣</h5><hr class="a001">
           <li><a href="https://www.yunlin.gov.tw/">雲林縣</a></li>
@@ -239,6 +241,7 @@ const sidebarContent = `
           <li><a href="https://www.ylcc.gov.tw/Default.aspx">縣議會</a></li>
           <li><a href="https://www.ylcc.gov.tw/News.aspx?n=22141&sms=21666">會議紀錄</a></li>
           <li><a href="http://msr.ylcc.gov.tw/portal/video_G.php">議事影音</a></li>
+          <li><a href="https://accounting.yunlin.gov.tw/News.aspx?n=1100&sms=9562">預決算查詢</a></li>
           <li><a href="https://law.yunlin.gov.tw/">主管法規</a></li>
       <h5 style="text-align: center;">嘉義縣</h5><hr class="a001">
           <li><a href="https://www.cyhg.gov.tw/Default.aspx">嘉義縣</a></li>
@@ -267,7 +270,7 @@ const sidebarContent = `
           <li><a href="https://www.ilcc.gov.tw/IlccHome.aspx">縣議會</a></li>
           <li><a href="https://www.ilcc.gov.tw/C0001.aspx">會議紀錄</a></li>
           <li><a href="https://mod.ilcc.gov.tw/mod/front2016/vod_show_pic_list.asp">議事影音</a></li>
-          <li><a href="https://www.ilcc.gov.tw/H0062.aspx">預決算查詢</a></li>
+          <li><a href="https://www.e-land.gov.tw/OpenData_Default.aspx?n=9929&sms=0&data=12327&sort=2">預決算查詢</a></li>
           <li><a href="https://www.ilcc.gov.tw/H0091.aspx">主管法規</a></li>
       <h5 style="text-align: center;">花蓮縣</h5><hr class="a001">
           <li><a href="https://www.hl.gov.tw/">花蓮縣</a></li>
@@ -279,6 +282,7 @@ const sidebarContent = `
           <li><a href="https://www.hlcc.gov.tw/meeting_book_search.php">會議紀錄</a></li>
           <li><a href="https://www.hlcc.gov.tw/video_1.php#area1">議事影音</a></li>
           <li><a href="https://glrs.hl.gov.tw/glrsout/index.aspx">主管法規</a></li>
+          <li><a href="https://as.hl.gov.tw/List_sp/0c9cde4096e14a83bc3535d68da539b1">預決算查詢</a></li>
       <h5 style="text-align: center;">臺東縣</h5><hr class="a001">
           <li><a href="https://www.taitung.gov.tw/">臺東縣</a></li>
           <li><a href="https://www.taitung.gov.tw/News.aspx?n=13365&sms=12649">縣長施政報告</a></li>
@@ -288,13 +292,15 @@ const sidebarContent = `
           <li><a href="https://www.taitungcc.gov.tw/1/meeting">會議紀錄</a></li>
           <li><a href="https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E8%AD%B0%E6%9C%83">議事影音</a></li>
           <li><a href="https://law.taitung.gov.tw/">主管法規</a></li>
+          <li><a href="https://www.taitung.gov.tw/News.aspx?n=13382&sms=12660">預決算查詢</a></li>
       <h5 style="text-align: center;">澎湖縣</h5><hr class="a001">
           <li><a href="https://www.penghu.gov.tw/ch/index.jsp">澎湖縣</a></li>
-          <li><a href="https://www.penghu.gov.tw/ch/home.jsp?id=10295">縣長施政報告|年度施政報告</a></li>
+          <li><a href="https://www.penghu.gov.tw/ch/home.jsp?id=10051">縣長施政報告|年度施政報告</a></li>
           <li><a href="http://www.phcouncil.gov.tw/">議會</a></li>
           <li><a href="https://96405704-my.sharepoint.com/personal/penghucc_96405704_onmicrosoft_com1/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fpenghucc%5F96405704%5Fonmicrosoft%5Fcom1%2FDocuments%2F%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84&ga=1">會議紀錄</a></li>
           <li><a href="https://www.youtube.com/@penghucc/playlists">議事影音</a></li>
           <li><a href="https://www.penghu.gov.tw/ch/home.jsp?id=10334">主管法規</a></li>
+          <li><a href="https://www.penghu.gov.tw/ch/home.jsp?id=10077">預決算查詢</a></li>
       <h5 style="text-align: center;">金門縣</h5><hr class="a001">
           <li><a href="https://www.kinmen.gov.tw/Default.aspx">金門縣</a></li>
           <li><a href="https://www.kinmen.gov.tw/News.aspx?n=64DB5EA5F8C07F5D&sms=E4648578D797B924">縣長施政報告|年度施政報告</a></li>
@@ -309,7 +315,7 @@ const sidebarContent = `
           <li><a href="https://law.kinmen.gov.tw/index.aspx">主管法規</a></li>
       <h5 style="text-align: center;">連江縣</h5><hr class="a001">
           <li><a href="https://www.matsu.gov.tw/">連江縣</a></li>
-          <li><a href="https://www.matsu.gov.tw/chhtml/downloadclass/371030000A/609">縣長施政報告</a></li>
+          <li><a href="https://www.matsu.gov.tw/chhtml/downloadclass/371030000A/616">縣長施政報告</a></li>
           <li><a href="https://www.matsu.gov.tw/chhtml/Downloadclass/371030000A/609?cclassid=40">年度施政報告</a></li>
           <li><a href="https://www.matsu.gov.tw/chhtml/download/371030000A/2615">機關工作報告</a></li>
           <li><a href="https://www.matsu.gov.tw/chhtml/newslist/371030000A/2652">縣政白皮書</a></li>
@@ -318,6 +324,7 @@ const sidebarContent = `
           <li><a href="https://client.matsu.idv.tw/gov/council/record.html">會議紀錄</a></li>
           <li><a href="https://client.matsu.idv.tw/gov/council/video.html">議事影音</a></li>
           <li><a href="https://law.matsu.gov.tw/">主管法規</a></li>
+          <li><a href="https://www.matsu.gov.tw/chhtml/downloadclass/371030000A0012/2025">預決算查詢</a></li>
       </details>
       <h3 style="text-align: center;">《審判日誌》</h3><hr class="a001">
           <details><summary>日誌清單</summary>

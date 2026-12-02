@@ -5,8 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>《呆呆教授》</title>
     <link href="../A0001.css" rel="stylesheet" />
-    <script src="《呆呆教授》-搜尋.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
     <script src="《呆呆教授》-搜尋 -資料庫.js"></script>
+    <script src="《呆呆教授》-搜尋 -渲染資料庫.js"></script>
+    <script src="《呆呆教授》-搜尋.js"></script>
+    <script src="../渲染搜尋.js"></script>
     <style>
         /* 暗黑高質感風格 */
         body {
@@ -37,30 +40,37 @@
         <select id="catFilter" onchange="filterData()">
             <option value=" ">主題</option>
             <option value=" ">全部</option>
-            <option value="《修道院》修室">《修道院》修室</option>
-            <option value="《修道院》修真">《修道院》修真</option>
-            <option value="《修道院》修道">《修道院》修道</option>
-            <option value="《修道院》修體">《修道院》修體</option>
+            <option value="《繪圖-講解》">《繪圖-講解》</option>
             <option value="《劇本-講解》">《劇本-講解》</option>
-            <option value="《商學院》">《商學院》</option>
-            <option value="《建築學》">《建築學》</option>
-            <option value="《戰爭學院》">《戰爭學院》</option>
-            <option value="《法學院》">《法學院》</option>
-            <option value="《社會學院》">《社會學院》</option>
-            <option value="《禁忌》">《禁忌》</option>
+            <option value="《音樂-講解》">《音樂-講解》</option>
+            <option value=" ">---☯---</option>
             <option value="《科博館》">《科博館》</option>
             <option value="《數學館》">《數學館》</option>
-            <option value="《繪圖-講解》">《繪圖-講解》</option>
+            <option value="《建築學》">《建築學》</option>
+            <option value="《法學院》">《法學院》</option>
             <option value="《語言研究院》">《語言研究院》</option>
+            <option value=" ">---☯---</option>
+            <option value="《修道院》修道">《修道院》修道</option>
+            <option value="《修道院》修體">《修道院》修體</option>
+            <option value="《修道院》修真">《修道院》修真</option>
+            <option value="《修道院》修室">《修道院》修室</option>
+            <option value=" ">---☯---</option>
+            <option value="《商學院》">《商學院》</option>
             <option value="《醫學院》">《醫學院》</option>
-            <option value="《青丘事務所》">《青丘事務所》</option>
+            <option value="《社會學院》">《社會學院》</option>
             <option value="《青丘書館》">《青丘書館》</option>
-            <option value="《音樂-講解》">《音樂-講解》</option>
+            <option value="《戰爭學院》">《戰爭學院》</option>
+            <option value=" ">---☯---</option>
+            <option value="《禁忌》">《禁忌》</option>
+            <option value="《青丘事務所》">《青丘事務所》</option>
             <option value="吟遊詩章-圓桌會議">吟遊詩章-圓桌會議</option>
+            <option value=" ">---☯---</option>
             <option value="《虛擬人生》">《虛擬人生》</option>
             <option value="《遺跡先遣隊》">《遺跡先遣隊》</option>
             <option value="《青丘之燕》">《青丘之燕》</option>
+            <option value=" ">---☯---</option>
             <option value="簡介">簡介</option>
+            <option value=" ">---☯---</option>
             <option value="《2017》">《2017》</option>
             <option value="《2025》">《2025》</option>
             <option value="《2026》">《2026》</option>
