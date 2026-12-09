@@ -15,6 +15,8 @@ const allCategories = [
 
 // 1. 原始資料庫 (表格1 的真實內容)
 const workData = [
+    { date: '2026-12-10', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E6%94%BF%E5%AE%A2%E7%AF%87', area: ' 《永夜暗夜》', category: ' 《社會學院》', title: ' 政客篇', rarity: ' 稀有', prefix: ' 哲學篇<BR>精神病<BR>菁英笨蛋<BR>溝通篇<BR>表達敘述<BR>問題總結<BR>底層陷阱<BR>同溫層篇', suffix: ' 二元對立<BR>認知誤導<BR>貪污腐敗<BR>感覺<BR>溝通<BR>盲從<BR>邏輯<BR>口號' },
+    { date: '2026-12-10', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E6%88%90%E5%B0%B1%E7%AF%87', area: ' 《永夜暗夜》', category: ' 《青丘書館》', title: ' 成就篇', rarity: ' 稀有', prefix: ' 善用零碎的時間<BR>動力篇<BR>興趣篇<BR>興趣＆職業之矛盾篇', suffix: ' 心靈<BR>認知誤導<BR>職場' },
     { date: '2026-12-02', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E4%BD%9C%E7%B7%A8%E6%9B%B2%E7%AF%87', area: ' 《永夜暗夜》', category: ' 《音樂-講解》', title: ' 作編曲篇', rarity: ' 稀有', prefix: ' 《藝術學院》<br>建構與拆解', suffix: ' 音樂' },
     { date: '2026-12-02', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E5%94%B1%E6%AD%8C%E8%87%A8%E6%91%B9', area: ' 《永夜暗夜》', category: ' 《音樂-講解》', title: ' 唱歌臨摹', rarity: ' 魔法', prefix: ' 《藝術學院》<br>建構與拆解', suffix: ' 音樂' },
     { date: '2026-12-02', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E5%BA%B7%E8%8E%8A%E5%A4%A7%E9%81%93', area: ' 《永夜暗夜》', category: ' 《社會學院》', title: ' 康莊大道', rarity: ' 傳奇', prefix: ' 問題導向<br>選舉篇<br>萬教歸一<br>坦蕩篇<br>續戰篇', suffix: ' 投資成本<br>認知誤導<br>教育<br>心靈<br>開創者<br>貪污腐敗<br>二元對立<br>規劃佈局' },

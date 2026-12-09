@@ -431,13 +431,15 @@ const sidebarContent = `
           </details>
       <h3 style="text-align: center;">《主管機關》</h3><hr class="a001">
           <details><summary>部門清單</summary>
-          <li><a onclick="changeIframe('網址')">[中央/地方]機關...</a></li>
-          <li><a onclick="changeIframe('網址')">[中央/地方]機關...</a></li>
+          <li><a onclick="changeIframe('../《啊呆小破棧》/《圓桌廳堂》.html')">總瀏覽</a></li>
+          <li>---------☯---------</li>
+          <li>《臺東縣》20190508縣長施政總報告-簡報版</a></li>
           <li><a onclick="changeIframe('')">.</a></li>
           </details>
       <h3 style="text-align: center;">《專案整理》</h3><hr class="a001">
           <details><summary>整理清單</summary>
-          <li><a onclick="changeIframe('網址')">專案名稱...</a></li>
+          <li><a onclick="changeIframe('倉庫/《專案整理》.html')">總瀏覽</a></li>
+          <li>---------☯---------</li>
           <li><a onclick="changeIframe('倉庫/清單/專案整理-萊克多巴胺.html')">萊克多巴胺</a></li>
           <li><a onclick="changeIframe('')">.</a></li>
           </details>

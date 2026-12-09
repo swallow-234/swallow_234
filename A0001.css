@@ -51,6 +51,52 @@
       --A023: #0d0d0d;/*微亮黑*/
       color-scheme: dark;/*將整個頁面設定為深色主題*/
     }
+
+/*文字顏色 */
+.T001 { color: var(--A001); }    /*橘色*/
+.T002 { color: var(--A001A); }   /*橘色*/
+.T003 { color: var(--A001B); }   /*深橘色*/
+.T004 { color: var(--C001); }    /* 透明橘色 */
+.T005 { color: var(--C001A); }   /* 透明橘色 */
+.T006 { color: var(--A002); }    /*紫色*/
+.T007 { color: var(--B002); }    /*淺紫色*/ 
+.T008 { color: var(--A003); }    /*紅色*/
+.T009 { color: var(--A004); }    /*黃色*/
+.T010 { color: var(--A005); }    /*綠色*/
+.T011 { color: var(--A005A); }   /*綠色*/
+.T012 { color: var(--A006); }    /*青色*/
+.T013 { color: var(--C006); }    /* 透明青 */
+.T014 { color: var(--B006); }    /*青色*/
+.T015 { color: var(--A007); }    /*藍色*/
+.T016 { color: var(--B007); }    /*白藍色*/
+.T017 { color: var(--B007A); }   /*亮藍色*/
+.T018 { color: var(--A007A); }   /*灰藍色*/
+.T019 { color: var(--A007B); }   /*淺灰藍色*/
+.T020 { color: var(--A007C); }   /*淺淺灰藍色*/
+.T021 { color: var(--A008); }    /*粉色*/
+.T022 { color: var(--A009A); }   /*灰色*/
+.T023 { color: var(--A009); }    /*灰色*/
+.T024 { color: var(--A009A); }   /*淡灰色*/
+.T025 { color: var(--A010); }    /*灰白色*/
+.T026 { color: var(--A011); }    /*淺灰色*/
+.T027 { color: var(--A021A); }   /*灰色*/
+.T028 { color: var(--A021); }    /*灰色*/
+.T029 { color: var(--A012); }    /*灰色*/
+.T030 { color: var(--A013); }    /*深灰色*/
+.T031 { color: var(--A019); }    /*深灰色2*/
+.T032 { color: var(--A020); }    /*深灰色3*/
+.T033 { color: var(--A014); }    /*黑色*/
+.T034 { color: var(--A015); }    /*黑灰色*/
+.T035 { color: var(--A016); }    /*經典玫瑰金*/
+.T036 { color: var(--A017); }    /*淺亮玫瑰金*/
+.T037 { color: var(--A018); }    /*深霧玫瑰金*/
+.T038 { color: var(--C018); }    /*透明玫瑰金*/
+.T039 { color: var(--A022); }    /*微亮藍黑*/
+.T040 { color: var(--A023); }    /*微亮黑*/
+
+
+
+
 /* 文字樣式 */
   p, dt, dd, li {color: var(--A009);}
   h1 {color: var(--A001);}
@@ -232,7 +278,7 @@
     color: var(--A001);        /* 滑鼠移上去時文字顏色變色 */
     text-decoration: underline; /* 加上底線 */
     text-decoration-color: var(--A011);   /* 設定底線顏色*/
-    background-color: var(--A012);  /* 背景變淡灰色 */
+    /*background-color: var(--A012);  /* 背景變淡灰色 */*/
   }
   a:-webkit-any-link {
     text-decoration-color: var(--A011);   /* 設定底線顏色*/
@@ -658,7 +704,7 @@
     .my-custom-table th, .my-custom-table td { border: 1px solid var(--A002); padding: 12px 20px; text-align: left;}
     .my-custom-table th { background: var(--A011); color: var(--A004); letter-spacing: 2px; }
     .my-custom-table tr:nth-child(even) { background: var(--A014); }
-    .my-custom-table tr:hover { background: var(--B002); }
+    .my-custom-table tr:hover { background: var(--A007A); }
     .my-custom-table {  word-break: break-all;       /* 遇到長英文或網址強制換行 */ }
     .link-cell a { color: var(--A001);
                    text-decoration: underline; /* 加上底線 */
@@ -1009,10 +1055,15 @@
   }
 
   /* 稀有度標籤顏色 */
-  .rare-傳奇 { color: var(--A001B); font-weight: bold; }
+  .rare-神話 { color: var(--A008);}
+  .rare-傳奇 { color: var(--A001B);}
   .rare-稀有 { color: var(--A004); }
   .rare-魔法 { color: var(--A007); }
   .rare-一般 { color: var(--A009A); }
+
+  .rare-重度 { color: var(--A003); }
+  .rare-中度 { color: var(--A004); }
+  .rare-輕度 { color: var(--A007); }
 
   /* 控制隱藏與顯示的 Class */
   .hidden { display: none !important; }
@@ -1029,3 +1080,24 @@
             margin-left: 4px;
             font-weight: 500;
         }
+
+/* textarea 文字輸入框 */
+  .txt001 {
+      padding: 10px;
+      color: var(--A018); 
+      background-color: var(--A007A);  
+      width: 100%;
+      height: 100px;
+      border-color: var(--C001A);
+      opacity: 1; 
+      outline: none; /* 移除瀏覽器預設外框，改用自訂邊框或光暈 */
+      box-sizing: border-box; /* 確保 padding 不會把寬度撐爆 */
+      resize: vertical; /* 只允許上下拉動調整高度，避免左右撐破版面 */
+
+
+  }
+  .txt001:hover {/* 滑鼠移入（Hover）微提示 */
+      border-color: var(--A018); 
+  }
+
+
