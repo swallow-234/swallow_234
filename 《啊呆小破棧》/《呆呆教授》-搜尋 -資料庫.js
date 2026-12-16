@@ -15,6 +15,7 @@ const allCategories = [
 
 // 1. 原始資料庫 (表格1 的真實內容)
 const workData = [
+    { date: '2026-12-16', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E6%B7%B7%E4%BA%82%E7%B4%9B%E7%88%AD', area: ' 《永夜暗夜》', category: ' 《社會學院》', title: ' 混亂紛爭', rarity: ' 稀有', prefix: ' 政客篇<BR>黑道篇<BR>問題導向<BR>成就篇<BR>犯罪篇<BR>問題總結<BR>動力篇', suffix: ' 二元對立<BR>認知誤導<br>教育' },
     { date: '2026-12-10', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E6%94%BF%E5%AE%A2%E7%AF%87', area: ' 《永夜暗夜》', category: ' 《社會學院》', title: ' 政客篇', rarity: ' 稀有', prefix: ' 哲學篇<BR>精神病<BR>菁英笨蛋<BR>溝通篇<BR>表達敘述<BR>問題總結<BR>底層陷阱<BR>同溫層篇', suffix: ' 二元對立<BR>認知誤導<BR>貪污腐敗<BR>感覺<BR>溝通<BR>盲從<BR>邏輯<BR>口號' },
     { date: '2026-12-10', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E6%88%90%E5%B0%B1%E7%AF%87', area: ' 《永夜暗夜》', category: ' 《青丘書館》', title: ' 成就篇', rarity: ' 稀有', prefix: ' 善用零碎的時間<BR>動力篇<BR>興趣篇<BR>興趣＆職業之矛盾篇', suffix: ' 心靈<BR>認知誤導<BR>職場' },
     { date: '2026-12-02', path: '⛩︎', pathUrl: 'https://sites.google.com/view/swallow2359/%E5%80%89%E5%BA%AB/%E4%BD%9C%E7%B7%A8%E6%9B%B2%E7%AF%87', area: ' 《永夜暗夜》', category: ' 《音樂-講解》', title: ' 作編曲篇', rarity: ' 稀有', prefix: ' 《藝術學院》<br>建構與拆解', suffix: ' 音樂' },
